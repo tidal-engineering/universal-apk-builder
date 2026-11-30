@@ -7,7 +7,7 @@ jobs:
     name: Test Build Universal APK - local
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v2.8.0
       - name: "Build Universal APK - Step"
         uses: ./
         with:
