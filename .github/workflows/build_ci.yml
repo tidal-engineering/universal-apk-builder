@@ -9,7 +9,7 @@ jobs:
     name: Test Build Universal APK - remote
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v2.8.0
       - name: Download test keystore file
         uses: wei/wget@v1
         with: 
