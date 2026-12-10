@@ -11,11 +11,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v2.8.0
       - name: Download test keystore file
-        uses: wei/wget@v1
+        uses: wei/wget@v1.1.1
         with: 
           args: -O keystore.jks https://github.com/skywall/universal-apk-builder/blob/master/test/keystore.jks?raw=true
       - name: Download test AAB file
-        uses: wei/wget@v1
+        uses: wei/wget@v1.1.1
         with: 
           args: -O app.aab https://github.com/skywall/universal-apk-builder/blob/master/test/app-release.aab?raw=true
       - name: "Build Universal APK"
