@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/build_ci.yml':
         - 'actions/checkout@v2.8.0'
         - 'skywall/universal-apk-builder@master'
-        - 'wei/wget@v1'
+        - 'wei/wget@v1.1.1'
     '.github/workflows/build_local.yml':
         - 'actions/checkout@v2.8.0'
     '.github/workflows/verify-actions-lock.yml':
@@ -28,8 +28,8 @@ dependencies:
         commit: 'sha1-f8684f01e64c850c5d005224fcc5566321c0ceac'
         owner_id: 5667370
         repo_id: 250890606
-    'wei/wget@v1':
-        ref: 'v1'
-        commit: 'sha1-c15e476d1463f4936cb54f882170d9d631f1aba5'
+    'wei/wget@v1.1.1':
+        ref: 'v1.1.1'
+        commit: 'sha1-ca0a6b7f0fdd7ffbe9d4cec0b9696f2dc658d3c9'
         owner_id: 5880908
         repo_id: 197506876
